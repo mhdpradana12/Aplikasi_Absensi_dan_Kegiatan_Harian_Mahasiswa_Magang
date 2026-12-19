@@ -1,0 +1,1 @@
+git rm -r --cached apps/cetak/files template/sass/.sass-cache
